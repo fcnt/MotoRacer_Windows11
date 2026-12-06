@@ -1,0 +1,9 @@
+LIBRARY mrreg032
+EXPORTS
+    RegOpenKeyExA=_OpenGameKey@20
+    RegQueryValueExA=_QueryGameValue@24
+    RegCloseKey=_CloseGameKey@4
+    RegDeleteKeyA=_DeleteGameKey@8
+    RegSetValueExA=_SetGameValue@24
+    RegDeleteValueA=_DeleteGameValue@8
+    RegCreateKeyExA=_CreateGameKey@36

@@ -1,0 +1,15 @@
+LIBRARY mrmmx
+EXPORTS
+    mciSendCommandA=_SendCddaCommand@16
+    mixerClose=mrcda.mixerClose
+    mixerSetControlDetails=mrcda.mixerSetControlDetails
+    mixerOpen=mrcda.mixerOpen
+    mixerGetNumDevs=mrcda.mixerGetNumDevs
+    mciGetErrorStringA=mrcda.mciGetErrorStringA
+    joyGetNumDevs=_MotoJoyCount@0
+    joyGetDevCapsA=_MotoJoyCaps@12
+    joyGetPosEx=_MotoJoyPosition@8
+    mixerGetControlDetailsA=mrcda.mixerGetControlDetailsA
+    mixerGetLineControlsA=mrcda.mixerGetLineControlsA
+    timeGetTime=mrcda.timeGetTime
+    mixerGetLineInfoA=mrcda.mixerGetLineInfoA

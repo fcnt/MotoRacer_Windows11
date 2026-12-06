@@ -1,0 +1,30 @@
+﻿Moto Racer ― Windows 11 での遊び方
+
+1. エクスプローラーでこのフォルダーを開き、Play Moto Racer.cmd をダブルクリックします。元ディスクのデータトラックをマウントしてからゲームが起動します。
+2. 起動時のデモは Esc キーで進められます。最初の名前入力画面で名前を決め、メインメニューで Play Solo を選びます。
+3. 矢印キーと Enter で項目を選択できます。走行中は ↑ で加速し、←・→ で操舵します。操作の割り当てはゲーム内の Options で確認できます。
+
+初期設定は英語・全画面です。Alt+Enter で表示モードを切り替えられます。
+フォルダーを移動する場合は、中身をまとめて移動してください。セーブ用に書き込み可能なフォルダーが必要です。
+
+XInputゲームパッドの使い方
+
+起動前にXbox互換のXInputゲームパッドを接続します。初回はキーボードで
+Options → Controller → JOYSTICK → Accept と進んでください。
+・メニューはキーボードの矢印キーと Enter で操作
+・操舵は左スティックの左右または十字キーの左右
+・加速は RT または A、ブレーキは LT または B
+・割り当ての変更はゲーム内の Config
+キーボードで遊ぶときは、Controller を KEYBOARD に戻してください。
+
+この版の構成
+
+・MOTO.EXE とゲームデータは、元のディスクイメージの DISK1data.z から直接展開しました。
+・MOTO.EXE の読み込み先を調整し、旧インストーラーが登録するゲーム固有の設定を同梱 DLL から供給します。
+・描画には DDrawCompat v0.7.2 を使い、ゲームが要求する16ビット色をエミュレートします。
+・CDのBGMは、Direct-WinMM v2.3.2 が Music の Track02.wav ～ Track13.wav を読み込んで再生します。元のWAVはそのまま収録し、ディスク確認用のトラック長はWAVからCDと同じ単位で計算します。
+・旧インストーラーと管理者権限は不要です。ゲーム終了後は、エクスプローラーで MOTO_RACER ドライブを右クリックして「取り出し」を選べます。
+
+互換ツールの配布元
+https://github.com/narzoul/DDrawCompat/releases/tag/v0.7.2
+https://github.com/Jione/Direct-WinMM/releases/tag/v2.3.2
